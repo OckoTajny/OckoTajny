@@ -1,3 +1,0 @@
-# Daily workflow deps (heatmap only) – keep this file light, the cron installs it.
-requests==2.32.3
-beautifulsoup4==4.12.3
