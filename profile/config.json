@@ -1,0 +1,72 @@
+{
+  "username": "OckoTajny",
+  "name": "JACHYM",
+  "fullName": "Jáchym Šolta",
+  "role": "Full stack developer",
+  "location": "Czech Republic",
+  "about": [
+    { "message": "building ppipac: self-hosted messaging hub", "date": "2026-12-16" },
+    { "message": "shipping wol-server and wol-cli in Go", "date": "2026-12-09" },
+    { "message": "built dok: self-hosted deploy platform in Rust", "date": "2026-11-16" },
+    { "message": "shipped velin: remote control for servers and agents", "date": "2026-11-05" },
+    { "message": "started building in public", "date": "2021-08-09" }
+  ],
+  "stack": [
+    { "name": "Rust", "icon": "siRust", "color": "#CE422B" },
+    { "name": "Go", "icon": "siGo", "color": "#00ADD8" },
+    { "name": "TypeScript", "icon": "siTypescript", "color": "#3178C6" },
+    { "name": "Python", "icon": "siPython", "color": "#3776AB" },
+    { "name": "React", "icon": "siReact", "color": "#61DAFB" },
+    { "name": "React Native", "icon": "siExpo", "color": "#000020" },
+    { "name": "Next.js", "icon": "siNextdotjs", "color": "#000000" },
+    { "name": "Laravel", "icon": "siLaravel", "color": "#FF2D20" },
+    { "name": "Kotlin", "icon": "siKotlin", "color": "#7F52FF" },
+    { "name": "PostgreSQL", "icon": "siPostgresql", "color": "#4169E1" },
+    { "name": "Docker", "icon": "siDocker", "color": "#2496ED" },
+    { "name": "Linux", "icon": "siLinux", "color": "#FCC624" },
+    { "name": "Bash", "icon": "siGnubash", "color": "#4EAA25" },
+    { "name": "Git", "icon": "siGit", "color": "#F05032" },
+    { "name": "C", "icon": "siC", "color": "#A8B9CC" },
+    { "name": "WhatsApp", "icon": "siWhatsapp", "color": "#25D366" }
+  ],
+  "projects": [
+    {
+      "name": "ppipac",
+      "repo": "clipspace/ppipac",
+      "url": "https://github.com/clipspace/ppipac",
+      "description": "Self-hosted messaging hub: Rust server, WhatsApp bridge and Next.js web.",
+      "language": "TypeScript",
+      "tags": ["self-hosted", "rust", "whatsapp"]
+    },
+    {
+      "name": "dok",
+      "repo": "OckoTajny/dok",
+      "url": "https://github.com/OckoTajny/dok",
+      "description": "Tiny self-hosted deploy platform in Rust: push, Docker, reverse proxy with TLS.",
+      "language": "Rust",
+      "tags": ["rust", "docker", "cli"]
+    },
+    {
+      "name": "velin",
+      "repo": "OckoTajny/velin",
+      "url": "https://github.com/OckoTajny/velin",
+      "description": "Remote control for servers and AI coding agents.",
+      "language": "TypeScript",
+      "tags": ["ai", "servers", "remote"]
+    },
+    {
+      "name": "wol-server",
+      "repo": "OckoTajny/wol-server",
+      "url": "https://github.com/OckoTajny/wol-server",
+      "description": "Server side of my wake-on-LAN project, written in Go.",
+      "language": "Go",
+      "tags": ["golang", "wol", "self-hosted"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/OckoTajny", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/OckoTajny", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:jachym@solta.tech", "icon": "mail" },
+    { "label": "Web", "url": "https://www.solta.tech", "icon": "web" }
+  ]
+}
