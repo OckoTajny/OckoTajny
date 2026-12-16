@@ -34,7 +34,7 @@ LINES = [
     ("Location", "Czech Republic"),
     ("Now", "Building ppipac (ClipSpace)"),
     ("Stack", "Rust · Laravel · Kotlin · React Native"),
-    ("Also", "Python · Prisma · PostgreSQL · Supabase"),
+    ("Also", "Python · Golang · PostgreSQL · Cybersecurity"),
     ("Rice", "Hyprland dotfiles → OckoTajny/dotfiles"),
     ("Web", "www.solta.tech"),
     ("Mail", "jachym@solta.tech"),
